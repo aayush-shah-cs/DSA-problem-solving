@@ -1,13 +1,18 @@
 class Solution {
 public:
     void sortColors(vector<int>& nums) {
+        int idx=0;
         for(int i=0;i<nums.size();i++){
-            for(int j=0;j<nums.size();j++){
-                if(nums[i] < nums[j]){
-                    swap(nums[i],nums[j]);
-                }
+            if(nums[i] == 0){
+                swap(nums[idx++],nums[i]);
+                // idx++;
             }
         }
-        // this is O(n^2) method, we do can optimize the time complexity
+        for(int i=0;i<nums.size();i++){
+            if(nums[i] == 1){
+                swap(nums[idx++],nums[i]);
+                // idx++;
+            }
+        }
     }
 };
