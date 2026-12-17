@@ -1,17 +1,27 @@
 class Solution {
 public:
-    vector<int> findDegrees(vector<vector<int>>& matrix) {
-        vector<int> degree;
-        int n = matrix.size();
-        int m = matrix[0].size();
-    
-        for(int i=0;i<n;i++){
-            int sum = 0;
-            for(int j=0;j<m;j++){
-                sum += matrix[i][j]; 
+    void dfs(int u,vector<vector<int>>& adj,vector<bool>& vis,vector<int>& ans,int n){
+        vis[u]=true;
+        for(int v=0;v<n;v++){
+            if(adj[v][u]==1){
+                ans[u]++;
+                if(!vis[v]){
+                    dfs(v,adj,vis,ans,n);
+                }
             }
-            degree.push_back(sum);
         }
-        return degree;
+    }
+    vector<int> findDegrees(vector<vector<int>>& matrix) {
+        //using dfs
+        int n=matrix.size();
+        vector<int> ans(n,0);
+        vector<bool> vis(n,false);
+
+        for(int i=0;i<n;i++){
+            if(!vis[i]){
+                dfs(i,matrix,vis,ans,n);
+            }
+        }
+        return ans;
     }
 };
