@@ -813,6 +813,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Database
 |  |
 | ------- |
+| [1148-article-views-i](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/1148-article-views-i) |
 | [1683-invalid-tweets](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/1683-invalid-tweets) |
 ## Doubly-Linked List
 |  |
