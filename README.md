@@ -204,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/0231-power-of-two) |
 | [0263-ugly-number](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/0263-ugly-number) |
 | [0264-ugly-number-ii](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/0264-ugly-number-ii) |
+| [0319-bulb-switcher](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/0319-bulb-switcher) |
 | [0342-power-of-four](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/0342-power-of-four) |
 | [0412-fizz-buzz](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/0412-fizz-buzz) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -982,6 +983,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/0319-bulb-switcher) |
 | [3828-final-element-after-subarray-deletions](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/3828-final-element-after-subarray-deletions) |
 ## Bubble Sort
 |  |
