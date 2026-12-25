@@ -814,6 +814,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Database
 |  |
 | ------- |
+| [0197-rising-temperature](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/0197-rising-temperature) |
 | [0570-managers-with-at-least-5-direct-reports](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/0570-managers-with-at-least-5-direct-reports) |
 | [0577-employee-bonus](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/0577-employee-bonus) |
 | [0584-find-customer-referee](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/0584-find-customer-referee) |
