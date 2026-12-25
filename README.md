@@ -211,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/0672-bulb-switcher-ii) |
 | [0728-self-dividing-numbers](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/0728-self-dividing-numbers) |
 | [0836-rectangle-overlap](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/0877-stone-game) |
@@ -563,6 +564,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/0389-find-the-difference) |
 | [0397-integer-replacement](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/0397-integer-replacement) |
 | [0526-beautiful-arrangement](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/0526-beautiful-arrangement) |
+| [0672-bulb-switcher-ii](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/0672-bulb-switcher-ii) |
 | [1986-minimum-number-of-work-sessions-to-finish-the-tasks](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/1986-minimum-number-of-work-sessions-to-finish-the-tasks) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/2433-find-the-original-array-of-prefix-xor) |
 | [2527-find-xor-beauty-of-array](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/2527-find-xor-beauty-of-array) |
@@ -661,6 +663,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0337-house-robber-iii](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/0337-house-robber-iii) |
 | [0543-diameter-of-binary-tree](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -712,6 +715,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/0322-coin-change) |
 | [0542-01-matrix](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/0787-cheapest-flights-within-k-stops) |
