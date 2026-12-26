@@ -132,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3828-final-element-after-subarray-deletions](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/3828-final-element-after-subarray-deletions) |
 | [3833-count-dominant-indices](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/3833-count-dominant-indices) |
+| [3842-toggle-light-bulbs](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/3842-toggle-light-bulbs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/3898-find-the-degree-of-each-vertex) |
@@ -293,6 +294,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3668-restore-finishing-order](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/3668-restore-finishing-order) |
 | [3731-find-missing-elements](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/3731-find-missing-elements) |
 | [3829-design-ride-sharing-system](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/3829-design-ride-sharing-system) |
+| [3842-toggle-light-bulbs](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/3842-toggle-light-bulbs) |
 | [3969-valid-subarrays-with-matching-sum-digits-i](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/3969-valid-subarrays-with-matching-sum-digits-i) |
 | [4063-longest-subarray-divisible-by-k-with-at-most-one-negation-i](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/4063-longest-subarray-divisible-by-k-with-at-most-one-negation-i) |
 ## Binary Search
@@ -477,6 +479,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3536-maximum-product-of-two-digits](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/3536-maximum-product-of-two-digits) |
 | [3731-find-missing-elements](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/3842-toggle-light-bulbs) |
 ## Combinatorics
 |  |
 | ------- |
@@ -744,6 +747,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/3498-reverse-degree-of-a-string) |
 | [3701-compute-alternating-sum](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/3701-compute-alternating-sum) |
+| [3842-toggle-light-bulbs](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/3842-toggle-light-bulbs) |
 ## Union-Find
 |  |
 | ------- |
