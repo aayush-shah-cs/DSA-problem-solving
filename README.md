@@ -252,6 +252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3871-count-commas-in-range-ii](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/3876-construct-uniform-parity-array-ii) |
+| [3894-traffic-signal-color](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
@@ -414,6 +415,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3295-report-spam-message](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/3295-report-spam-message) |
 | [3498-reverse-degree-of-a-string](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/3498-reverse-degree-of-a-string) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3894-traffic-signal-color](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/3894-traffic-signal-color) |
 ## Sliding Window
 |  |
 | ------- |
@@ -748,6 +750,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3498-reverse-degree-of-a-string](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/3498-reverse-degree-of-a-string) |
 | [3701-compute-alternating-sum](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/3701-compute-alternating-sum) |
 | [3842-toggle-light-bulbs](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/aayush-shah-cs/DSA-problem-solving/tree/master/3894-traffic-signal-color) |
 ## Union-Find
 |  |
 | ------- |
